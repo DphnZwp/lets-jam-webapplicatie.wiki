@@ -1,4 +1,19 @@
 ## Figma ontwerpen
+![Home - Eerste keuze](https://user-images.githubusercontent.com/69635977/215587077-daaab76e-6e54-485a-af6a-a06925179faf.png)
+
+![Writing-lazy](https://user-images.githubusercontent.com/69635977/215587380-c957fcf9-6f9a-4a01-9387-5954cf7c750e.png)
+
+![Inloggen](https://user-images.githubusercontent.com/69635977/215587159-f6f9e4c2-9699-4645-8683-08d63b98b263.png)
+
+![Signup](https://user-images.githubusercontent.com/69635977/215587180-24add4b1-114c-440b-af70-c79ac95da875.png)
+
+![Empty state](https://user-images.githubusercontent.com/69635977/215587122-b2b7829e-f80f-4b66-b228-a267f7cc7ece.png)
+
+![Documents](https://user-images.githubusercontent.com/69635977/215586932-0bc53272-d78f-4e21-b1b0-7d5b8a7e583b.png)
+
+![Writing](https://user-images.githubusercontent.com/69635977/215587221-1b82bc65-b1c1-4736-ac99-c26f340d592a.png)
+
+## Oude ontwerpen
 
 ![Home - Eerste keuze](https://user-images.githubusercontent.com/69635977/212281493-55b91b0f-8a34-4dc2-808e-531e9caf51e1.png)
 
