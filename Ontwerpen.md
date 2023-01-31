@@ -1,3 +1,8 @@
+## Schetsen
+![IMG-1925](https://user-images.githubusercontent.com/69635977/215686747-9bc1290d-dc76-4d44-8b57-72b77f0fae62.jpg)
+
+![IMG-1924](https://user-images.githubusercontent.com/69635977/215686783-44eea34e-1ffc-4d60-b2ec-6f3bd2de0d63.jpg)
+
 ## Figma ontwerpen
 ![Home - Eerste keuze](https://user-images.githubusercontent.com/69635977/215587077-daaab76e-6e54-485a-af6a-a06925179faf.png)
 
