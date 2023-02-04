@@ -10,7 +10,7 @@ Voor de homepagina heb ik een schrift geschetst. Ik heb voor de tweede schets ge
 * Het zou leuk zijn als je gelijk een document kan schrijven zonder in te loggen. Kan je hier een oplossing voor kunnen bedenken?
 
 ## Styleguide
-![Styleguide](https://user-images.githubusercontent.com/69635977/216793235-2f47a4b8-0e5d-4c7d-9152-8aa358bd9b51.png)
+![Styleguide](https://user-images.githubusercontent.com/69635977/216793255-030df8f9-e4e1-4921-a037-74e8d3d6e81f.png)
 
 ## Figma ontwerpen
 ### Homepagina
