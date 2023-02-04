@@ -55,4 +55,4 @@ De functie "updateWordCount" berekent het aantal woorden in de "editor" variabel
 De sectie "word-counter" toont het aantal woorden op de webpagina, en de sectie "text-decoration" biedt knoppen voor het maken van de tekst vet, cursief of onderstreept.
 
 ### Div in plaats van textarea
-Rich text werkt alleen voor een div, omdat een textarea geen ```contenteditable="true"``` heeft.
+Rich text werkt alleen voor een div, omdat een textarea geen ```contenteditable="true"``` heeft. Dit heb ik getest.
