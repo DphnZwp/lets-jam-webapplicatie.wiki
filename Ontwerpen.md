@@ -1,5 +1,5 @@
 ## Schetsen
-Voor de homepagina heb ik een schrift en een notieboek geschetst. Ik heb voor de notieboek gekozen, omdat dat makkelijker na te maken is in met HTML en CSS.
+Voor de homepagina heb ik een schrift geschetst. Ik heb voor de tweede schets gekozen, omdat dat makkelijker na te maken is met HTML en CSS.
 
 ![IMG-1925](https://user-images.githubusercontent.com/69635977/215686747-9bc1290d-dc76-4d44-8b57-72b77f0fae62.jpg)
 
@@ -10,7 +10,7 @@ Voor de homepagina heb ik een schrift en een notieboek geschetst. Ik heb voor de
 * Het zou leuk zijn als je gelijk een document kan schrijven zonder in te loggen. Kan je hier een oplossing voor kunnen bedenken?
 
 ## Styleguide
-![Styleguide](https://user-images.githubusercontent.com/69635977/216792876-bb6ee2ce-a98a-4aef-b505-90b80fafd179.png)
+![Styleguide](https://user-images.githubusercontent.com/69635977/216793235-2f47a4b8-0e5d-4c7d-9152-8aa358bd9b51.png)
 
 ## Figma ontwerpen
 ### Homepagina
@@ -19,6 +19,8 @@ Ik heb bij de homepagina een "too lazy to login" sectie toegevoegd. Zo kunnen ge
 ![Home - Eerste keuze](https://user-images.githubusercontent.com/69635977/215587077-daaab76e-6e54-485a-af6a-a06925179faf.png)
 
 ### Too lazy to login - Schrijfpagina
+Je kan uitkiezen hoeveel woorden je wilt schrijven. Je kan ook zien hoeveel woorden je hebt getypt en 
+
 ![Writing-lazy](https://user-images.githubusercontent.com/69635977/215587380-c957fcf9-6f9a-4a01-9387-5954cf7c750e.png)
 
 ### Inloggen
