@@ -5,6 +5,10 @@ Voor de homepagina heb ik een schrift en een notieboek geschetst. Ik heb voor de
 
 ![IMG-1924](https://user-images.githubusercontent.com/69635977/215686783-44eea34e-1ffc-4d60-b2ec-6f3bd2de0d63.jpg)
 
+## Feedback die ik heb toegepast op mijn nieuwe ontwerpen
+* Kies een speelsere lettertype. Het lettertype van nu is niet speels genoeg.
+* Het zou leuk zijn als je gelijk een document kan schrijven zonder in te loggen. Kan je hier een oplossing voor kunnen bedenken?
+
 ## Styleguide
 ![Styleguide](https://user-images.githubusercontent.com/69635977/216792876-bb6ee2ce-a98a-4aef-b505-90b80fafd179.png)
 
@@ -44,3 +48,4 @@ Ik heb bij de homepagina een "too lazy to login" sectie toegevoegd. Zo kunnen ge
 
 ### Schrijfpagina
 ![Writing](https://user-images.githubusercontent.com/69635977/212281710-67a63f74-5664-4c31-8de9-8e1dcaa5083e.png)
+
