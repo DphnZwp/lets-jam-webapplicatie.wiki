@@ -1,1 +1,1 @@
-Welcome to the lets-jam-webapplicatie wiki!
+Welkom bij de lets-jam-webapplicatie wiki!
