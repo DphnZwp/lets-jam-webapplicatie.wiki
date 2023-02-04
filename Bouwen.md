@@ -5,7 +5,6 @@ De functie "updateWordCount" berekent het aantal woorden in de "editor" variabel
 
 De sectie "word-counter" toont het aantal woorden op de webpagina, en de sectie "text-decoration" biedt knoppen voor het maken van de tekst vet, cursief of onderstreept.
 
-Voorbeeld code:
 ```svelte
 <script>
 let editor;
