@@ -48,6 +48,8 @@ let editor;
 </main>
 ```
 
-Deze code is een simpele rijke tekstbewerker. Het heeft een aantal functies die gebruikers toelaten om veelgebruikte tekstopmaaktaken uit te voeren, zoals vet, cursief en onderstreept tekst. De functies handleBold, handleItalic en handleUnderline worden getriggerd door op de overeenkomstige knoppen in de gebruikersinterface te klikken en gebruiken de document.execCommand-methode om de gewenste opmaak toe te passen.
+Er zijn drie functies: "handleBold", "handleItalic" en "handleUnderline". Deze functies gebruiken de "document.execCommand" methode om tekst op de webpagina vet, cursief of onderstreept te maken.
 
-De code definieert ook een wordCount-variabele die het aantal woorden in de tekstbewerker bijhoudt. De functie updateWordCount update het aantal woorden door het aantal woorden in de tekstinhoud van de textarea te tellen.
+De functie "updateWordCount" berekent het aantal woorden in de "editor" variabele en slaat deze op in de "wordCount" variabele.
+
+De sectie "word-counter" toont het aantal woorden op de webpagina, en de sectie "text-decoration" biedt knoppen voor het maken van de tekst vet, cursief of onderstreept.
