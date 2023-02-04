@@ -58,7 +58,7 @@ let editor;
 Rich text werkt alleen voor een div, omdat een textarea geen ```contenteditable="true"``` heeft. Dit heb ik getest.
 
 ## Dynamic routing
-Ik heb de graphql-request bibliotheek gebruikt om gegevens te laden van een GraphQL API. Ik wou de slug gebruiken in plaats van het id, zodat ik zelf kan bepalen hoe ik de link namen benoem.
+Ik heb de graphql-request bibliotheek gebruikt om gegevens te laden van een GraphQL API. Ik wou de slug gebruiken in plaats van het id, zodat ik zelf kan bepalen wat de namen van links zijn.
 
 ```javascript
 import { GraphQLClient, gql } from 'graphql-request';
