@@ -5,6 +5,9 @@ Voor de homepagina heb ik een schrift en een notieboek geschetst. Ik heb voor de
 
 ![IMG-1924](https://user-images.githubusercontent.com/69635977/215686783-44eea34e-1ffc-4d60-b2ec-6f3bd2de0d63.jpg)
 
+## Styleguide
+![Styleguide](https://user-images.githubusercontent.com/69635977/216792876-bb6ee2ce-a98a-4aef-b505-90b80fafd179.png)
+
 ## Figma ontwerpen
 ### Homepagina
 Ik heb bij de homepagina een "too lazy to login" sectie toegevoegd. Zo kunnen gebruikers die niet willen inloggen gelijk een document schrijven.
