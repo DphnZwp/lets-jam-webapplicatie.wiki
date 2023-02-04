@@ -85,3 +85,6 @@ export async function load({ params }) {
 	return {data: data.document}
 }
 ```
+
+## Chat GPT
+Ik heb de graphql-request bibliotheek nog niet voor Svelte gebruikt, dus ik kreeg veel foutmeldingen met dynamic routing. Ik heb de ai chat GPT gebruikt om uit te zoeken waarom ik foutmeldingen kreeg. Chat GPT heeft uitgelegd dat ik een console.log() moet doen met ```await hygraph.request(query, variables)```. Nadat ik dit heb gedaan wist dat de return het probleem was. Ik had dit probleem uitgelegd aan Chat GPT en de oplossing die ik had gekregen is dat ik ```return {data: data.document}``` moet typen in plaats van ```return { data }```. Deze oplosing werkte!
