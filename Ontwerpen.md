@@ -3,7 +3,7 @@ Voor de homepagina heb ik een schrift geschetst. Ik heb voor het laatste schets 
 
 ![IMG-1925](https://user-images.githubusercontent.com/69635977/215686747-9bc1290d-dc76-4d44-8b57-72b77f0fae62.jpg)
 
-### Deze heb ik uitgekozen
+### Deze had ik uitgekozen
 ![IMG-1924](https://user-images.githubusercontent.com/69635977/215686783-44eea34e-1ffc-4d60-b2ec-6f3bd2de0d63.jpg)
 
 ## Feedback die ik heb toegepast op mijn nieuwe ontwerpen
