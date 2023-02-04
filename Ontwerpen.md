@@ -1,5 +1,5 @@
 ## Schetsen
-Voor de homepagina heb ik een schrift geschetst. Ik heb voor het laatste schets gekozen, omdat die schrift het makkelijkste na te maken is met HTML en CSS.
+Voor de homepagina heb ik een schrift geschetst. Ik heb voor het laatste schets gekozen, omdat die schrift het makkelijkste is om na te maken met HTML en CSS.
 
 ![IMG-1925](https://user-images.githubusercontent.com/69635977/215686747-9bc1290d-dc76-4d44-8b57-72b77f0fae62.jpg)
 
